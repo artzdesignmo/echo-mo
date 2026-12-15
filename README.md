@@ -11,7 +11,7 @@ Every note composed by code, in real time. An elegant generative ambient music s
 - **Music-box timbre** — sine + octave shimmer through a generated convolution reverb, all synthesized live with WebAudio (no samples, no files)
 - **Living visuals** — every note blooms into a soft orb that drifts upward; a pitch hairline traces recent notes
 - **Controls** — tempo (40–120 bpm), density (sparse → rich), volume
-- **OpenX standards** — Dela Gothic One headline, EN/中文 toggle (default EN), white / silver / black theme saved to localStorage
+- **Mountain Grey Lab standards** — Dela Gothic One headline, EN/中文 toggle (default EN), white / silver / black theme saved to localStorage
 
 ## Tech
 
@@ -25,4 +25,4 @@ Open `index.html` in a browser (audio requires a user gesture — press play).
 
 ☕ [Buy Me a Coffee](https://buymeacoffee.com/whynotartmoney)
 
-Part of the [OpenX](https://openx-mo.vercel.app/) open-source series.
+Part of the [Mountain Grey Lab](https://openx-mo.vercel.app/) open-source series.
