@@ -1,4 +1,4 @@
-# Echo Mo — Generative Ambient Music Studio
+# Echo — Generative Ambient Music Studio
 
 Every note composed by code, in real time. An elegant generative ambient music studio: pick a mood, press play, and listen to an endless pentatonic composition no one has ever heard before — and never will again.
 
